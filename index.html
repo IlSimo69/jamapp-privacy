@@ -58,13 +58,13 @@
 
   <div data-custom-class="body">
     <div><strong><span style="font-size: 26px;"><span data-custom-class="title">PRIVACY POLICY</span></span></strong></div>
-    <div><span style="color: rgb(127, 127, 127);"><strong><span style="font-size: 15px;"><span data-custom-class="subtitle">Last updated July 27, 2026</span></span></strong></span></div>
+    <div><span style="color: rgb(127, 127, 127);"><strong><span style="font-size: 15px;"><span data-custom-class="subtitle">Last updated August 7, 2026</span></span></strong></span></div>
     <div><br></div>
 
     <p><span data-custom-class="body_text">This Privacy Notice for <strong>Simone Gallina</strong> ('we', 'us', or 'our'), describes how and why we might access, collect, store, use, and/or share ('process') your personal information when you use our services ('Services'), including when you:</span></p>
     <ul>
       <li data-custom-class="body_text">Download and use our mobile application (<strong>JamIn</strong>, formerly known as JamApp, or any other application of ours that links to this Privacy Notice) on Android and/or iOS</li>
-      <li data-custom-class="body_text">Use JamIn. JamIn è un'app mobile (Android e iOS) che consente agli utenti di consultare jam session musicali, creare un profilo, partecipare (anche con ospiti), chattare nelle jam, esplorare i locali (Venues) e ricevere notifiche relative agli eventi.</li>
+      <li data-custom-class="body_text">Use JamIn. JamIn Ã¨ un'app mobile (Android e iOS) che consente agli utenti di consultare jam session musicali, creare un profilo, partecipare (anche con ospiti), chattare nelle jam, esplorare i locali (Venues) e ricevere notifiche relative agli eventi.</li>
       <li data-custom-class="body_text">Engage with us in other related ways, including any marketing or events</li>
     </ul>
     <p><span data-custom-class="body_text"><strong>Questions or concerns?</strong> Reading this Privacy Notice will help you understand your privacy rights and choices. We are responsible for making decisions about how your personal information is processed. If you do not agree with our policies and practices, please do not use our Services. If you still have any questions or concerns, please contact us at <a data-custom-class="link" href="mailto:jamapp@outlook.it">jamapp@outlook.it</a>.</span></p>
@@ -103,13 +103,15 @@
       <li data-custom-class="body_text"><strong>Profile information</strong> stored on your device: display name and preferred instrument.</li>
       <li data-custom-class="body_text"><strong>Jam participation data</strong> (synced to our backend): display name, instrument, arrival time, and guest participants you add to a jam.</li>
       <li data-custom-class="body_text"><strong>Chat messages</strong> you send within a jam (including your display name as sender).</li>
-      <li data-custom-class="body_text"><strong>Feedback emails</strong> you choose to send us (e.g. via “Send suggestions”), processed through your email app.</li>
+      <li data-custom-class="body_text"><strong>Message reports.</strong> If you report a chat message, we store on our backend: jam id, message id (when available), reported sender id and display name, your anonymous reporter id, reason (spam / offensive / other), an optional comment, and a timestamp. Reports are not shown to other users in the app.</li>
+      <li data-custom-class="body_text"><strong>Feedback emails</strong> you choose to send us (e.g. via â€œSend suggestionsâ€), processed through your email app.</li>
     </ul>
     <p><span data-custom-class="body_text"><strong>Sensitive Information.</strong> We do not process sensitive information.</span></p>
     <p><span data-custom-class="body_text"><strong>Automatically collected / technical data.</strong> When you use JamIn we may process:</span></p>
     <ul>
-      <li data-custom-class="body_text"><strong>Anonymous account identifier</strong> created via Supabase anonymous authentication, used to associate your participations and session on that device.</li>
+      <li data-custom-class="body_text"><strong>Anonymous account identifier</strong> created via Supabase anonymous authentication, used to associate your participations, session, and (if you submit one) message reports on that device.</li>
       <li data-custom-class="body_text"><strong>Local preferences</strong> on your device (e.g. language, theme, privacy acceptance, optional analytics preference).</li>
+      <li data-custom-class="body_text"><strong>Blocked users (on-device only).</strong> If you block a user in chat, that list is stored only on your device and is not synced to our servers. Unblocking is also local (Settings â†’ Blocked users). Blocking hides that userâ€™s messages for you on that device.</li>
       <li data-custom-class="body_text"><strong>Notifications.</strong> We may request permission to send local/push-style notifications (e.g. new jams, new participants, jam reminders). You can disable them in the device settings.</li>
     </ul>
     <p><span data-custom-class="body_text"><strong>Analytics.</strong> The app may show an optional analytics consent switch (default OFF). While analytics are OFF, we do not use analytics SDKs to track your usage. If we enable analytics in the future, we will only do so with your consent and update this Notice if needed.</span></p>
@@ -120,10 +122,12 @@
     <p><span data-custom-class="body_text"><em>In Short: We process your information to provide, improve, and administer our Services, communicate with you, for security and fraud prevention, and to comply with law. We may also process your information for other purposes with your consent.</em></span></p>
     <p><span data-custom-class="body_text"><strong>To deliver and facilitate delivery of services to the user.</strong> We may process your information to provide you with the requested service.</span></p>
     <p><span data-custom-class="body_text"><strong>To protect our Services.</strong> We may process your information as part of our efforts to keep our Services safe and secure, including fraud monitoring and prevention.</span></p>
+    <p><span data-custom-class="body_text"><strong>To moderate user-generated chat content.</strong> Before a chat message is stored, we may process the message text and related identifiers to apply automated filters (maximum length, send frequency / cooldown, and a short blocked-word list). Messages that fail these checks are not stored. These filters are good-faith safety measures and may not catch every inappropriate message.</span></p>
+    <p><span data-custom-class="body_text"><strong>To review reports.</strong> When you submit a message report, we process the report data so we can review it manually. There is no public moderation dashboard; reports are reviewed using our backend tools (Supabase Studio). If you need to contact us about a report or safety concern, email <a href="mailto:jamapp@outlook.it">jamapp@outlook.it</a>.</span></p>
     <p><span data-custom-class="body_text"><strong>To save or protect an individual's vital interest.</strong> We may process your information when necessary to prevent harm.</span></p>
     <p><span data-custom-class="body_text"><strong>To operate jam sessions and chat.</strong> We process participation and chat data so other users in the same jam can see participants and messages.</span></p>
     <p><span data-custom-class="body_text"><strong>To send service notifications.</strong> We may process technical data needed to notify you about relevant jam activity and reminders, where you have allowed notifications.</span></p>
-    <p><span data-custom-class="body_text"><strong>To remember your choices.</strong> We store local preferences (language, theme, privacy consent) on your device.</span></p>
+    <p><span data-custom-class="body_text"><strong>To remember your choices.</strong> We store local preferences (language, theme, privacy consent, and any locally blocked users) on your device.</span></p>
 
     <h2 id="legalbases" data-custom-class="heading_1">3. WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR INFORMATION?</h2>
     <p><span data-custom-class="body_text"><em>In Short: We only process your personal information when we have a valid legal reason under applicable law (e.g. consent, compliance with laws, contractual obligations, legitimate interests, vital interests).</em></span></p>
@@ -131,7 +135,7 @@
 
     <h2 id="whoshare" data-custom-class="heading_1">4. WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?</h2>
     <p><span data-custom-class="body_text"><em>In Short: We may share information in specific situations described in this section and/or with third parties.</em></span></p>
-    <p><span data-custom-class="body_text"><strong>Service providers / hosting (Supabase).</strong> We use <strong>Supabase</strong> as a backend hosting and authentication provider to store and process jam data, participations, chat messages, and anonymous session identifiers. Supabase processes this information on our behalf to operate the Services. For more information about Supabase, see their documentation and privacy materials at <a data-custom-class="link" href="https://supabase.com/" rel="noopener noreferrer" target="_blank">supabase.com</a>.</span></p>
+    <p><span data-custom-class="body_text"><strong>Service providers / hosting (Supabase).</strong> We use <strong>Supabase</strong> as a backend hosting and authentication provider to store and process jam data, participations, chat messages, message reports, and anonymous session identifiers. Supabase processes this information on our behalf to operate the Services. For more information about Supabase, see their documentation and privacy materials at <a data-custom-class="link" href="https://supabase.com/" rel="noopener noreferrer" target="_blank">supabase.com</a>.</span></p>
     <p><span data-custom-class="body_text"><strong>Other users of the Services.</strong> Information you submit in a jam context (e.g. participant name, instrument, arrival time, chat messages) is visible to other users who can access that jam.</span></p>
     <p><span data-custom-class="body_text"><strong>App stores.</strong> When you download JamIn from Google Play or the Apple App Store, those platforms process installation/account data according to their own privacy policies.</span></p>
     <p><span data-custom-class="body_text"><strong>Business Transfers.</strong> We may share or transfer your information in connection with, or during negotiations of, any merger, sale of company assets, financing, or acquisition of all or a portion of our business to another company.</span></p>
@@ -139,6 +143,7 @@
     <h2 id="inforetain" data-custom-class="heading_1">5. HOW LONG DO WE KEEP YOUR INFORMATION?</h2>
     <p><span data-custom-class="body_text"><em>In Short: We keep your information for as long as necessary to fulfil the purposes outlined in this Privacy Notice unless otherwise required by law.</em></span></p>
     <p><span data-custom-class="body_text">When we have no ongoing legitimate business need to process your personal information, we will either delete or anonymise such information, or securely store it and isolate it from any further processing until deletion is possible.</span></p>
+    <p><span data-custom-class="body_text"><strong>Message reports</strong> are kept for as long as reasonably necessary to review them and to protect the safety and integrity of the community, after which we delete or anonymise them when they are no longer needed. <strong>Blocked-user lists</strong> remain only on your device until you unblock users or clear/uninstall the app data.</span></p>
 
     <h2 id="infosafe" data-custom-class="heading_1">6. HOW DO WE KEEP YOUR INFORMATION SAFE?</h2>
     <p><span data-custom-class="body_text"><em>In Short: We aim to protect your personal information through organisational and technical security measures.</em></span></p>
